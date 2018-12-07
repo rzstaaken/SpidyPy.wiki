@@ -1,0 +1,17 @@
+#   Welcome to the SpidyPy wiki!
+
+## Projekt Spidy:
+### Funktion:
+* Raspberry Pi, egal welcher, oder ein ESP32 steuert die Abläufe (Bewegung) des Spidies.
+* Das Programm ist in Python geschrieben. Später sollte es auch auf dem ESP32 mit Micro-Python laufen.
+* Die 3D Druckvorlagen sind von Thingiverse.com. Zu finden https://www.thingiverse.com/thing:1009659
+* Die Hardware und die Software wird selber **hier** entwickelt!
+* Als Servo-Controller dient der **PCA9685**. Dies macht die Verdrahtung einfach. Zur Zeit kein Lötarbeiten!
+
+### Software:
+Die Python Startdatei ist **SpidyPy.py**
+
+Im Moment ist die Hardware mit ### (3x Raute) auskommentiert!  
+
+
+
