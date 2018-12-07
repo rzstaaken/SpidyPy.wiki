@@ -16,7 +16,7 @@ Im Moment ist die Hardware mit ### (3x Raute) auskommentiert!
 ### Entwicklungsstand: Beta-Phase
 Die Entwicklung ist noch in der Beta-Phase!
 Das Programm läuft ersteinmal, aber der Spidy leider noch nicht.
-Er kann sich zwar bewegen, aber leider fehlt ihm noch die Kraft zum selber aufzustehen.
+Er kann sich zwar bewegen, aber es fehlt ihm noch die Kraft um selber aufzustehen.
 
 
 
