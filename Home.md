@@ -10,9 +10,7 @@
 
 ### Software:
 Die Python Startdatei ist **SpidyPy.py**
-
-Im Moment ist die Hardware mit ### (3x Raute) auskommentiert!
-
+Die .gitignor ist auf Visual Studio, Visual Studio Code, PyCharm und andere angepasst.
 ### Entwicklungsstand: Beta-Phase
 Die Entwicklung ist noch in der Beta-Phase!
 Das Programm läuft ersteinmal, aber der Spidy leider noch nicht.
