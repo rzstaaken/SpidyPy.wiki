@@ -16,6 +16,45 @@ Die Entwicklung ist noch in der Beta-Phase!
 Das Programm läuft ersteinmal, aber der Spidy leider noch nicht.
 Er kann sich zwar bewegen, aber es fehlt ihm noch die Kraft um selber aufzustehen.
 
+### Raspberry Pi oder LINUX ich denke auch MAC OS
 
+* (Auf dem RPi noch nicht getestet!)
 
+* (Achtung, es könnte sein, dass die Namen sich ändern oder dass neue dazukommen!)
+
+* (Mit Hardware funktioniert es nur auf einem Raspberry mit dem Benutzer 'pi'!)
+
+Den Arbeitsordner erzeugen mit:
+```
+rkdir SpidyPy
+```
+
+Mit 'cd' in den Arbeitsordner wechseln.
+```
+cd SpidyPy
+```
+
+Einzelne Dateien von GitHub holen:
+Hier aber nur die gebraucht werden, beim ersten Mal alle. 
+```
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/Drag_and_Drop_Listbox.py
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/JsonIO.py
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/LegsMinMax.json
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/PCA9685.py
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/SpiderDefaults.py
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/SpidyPy.py
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/TrialPCA01.py
+```
+Unterordner im Arbeitsordner erzeugen:
+```
+mkdir pos
+```
+Wieder zurück mit:
+```
+cd ..
+```
+Programm starten:
+```
+python3 SpidyPy.Py
+```
 
