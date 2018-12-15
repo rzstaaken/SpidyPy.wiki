@@ -58,3 +58,11 @@ Programm starten:
 python3 SpidyPy.Py
 ```
 
+## Um Python 3.66 auf dem Raspberry Pi zu installieren
+
+```
+https://tecadmin.net/install-python-3-6-ubuntu-linuxmint/
+```
+
+Gesamte Anleitung befolgen. Die Installation dauert ca. 0,5 Stunden
+
