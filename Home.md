@@ -47,7 +47,16 @@ wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/TrialPCA
 ```
 Unterordner im Arbeitsordner erzeugen:
 ```
-mkdir pos
+mkdir posi
+```
+In den Ordner gehen:
+```
+cd posi
+```
+Die beiden Positionen von GitHub holen:
+```
+wget https://github.com/rzstaaken/SpidyPy/blob/master/SpidyPy/posi/SpidyHoch0.json
+wget https://github.com/rzstaaken/SpidyPy/blob/master/SpidyPy/posi/SpidyRunter0.json
 ```
 Wieder zurück mit:
 ```
@@ -55,14 +64,15 @@ cd ..
 ```
 Programm starten:
 ```
-python3 SpidyPy.Py
+python3 SpidyPy.py
 ```
 
-## Um Python 3.66 auf dem Raspberry Pi zu installieren
+## Auf dem neuen Raspbian Image ist schon Python 3.5.3 drauf. Nur wenn das Python kleiner 3.5 ist, sollte das neue Python installiert werden!
+## (Nur installieren wenn kleiner V3.5 ) Um Python 3.66 auf dem Raspberry Pi zu installieren
 
 ```
 https://tecadmin.net/install-python-3-6-ubuntu-linuxmint/
 ```
 
-Gesamte Anleitung befolgen. Die Installation dauert ca. 0,5 Stunden
+Gesamte Anleitung befolgen. Die Installation dauert ca. 0,5 Stunden.
 
