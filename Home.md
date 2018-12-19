@@ -67,8 +67,8 @@ Programm starten:
 python3 SpidyPy.py
 ```
 
-## Auf dem neuen Raspbian Image ist schon Python 3.5.3 drauf. Nur wenn das Python kleiner 3.5 ist, sollte das neue Python installiert werden!
-## (Nur installieren wenn kleiner V3.5 ) Um Python 3.66 auf dem Raspberry Pi zu installieren
+# Auf dem neuen Raspbian Image ist schon Python 3.5.3 drauf. Nur wenn das Python kleiner 3.5 ist, sollte das neue Python installiert werden!
+# (Nur installieren wenn kleiner V3.5 ) Um Python 3.66 auf dem Raspberry Pi zu installieren
 
 ```
 https://tecadmin.net/install-python-3-6-ubuntu-linuxmint/
