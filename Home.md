@@ -82,5 +82,5 @@ Auf dem neuen Raspbian Image November 2018 ist schon Python V3.5.3 drauf. Nur we
 
 ### **Raspberry Pi** Nur installieren wenn Python kleiner V3.5 ) Um Python V3.66 auf dem Raspberry Pi zu installieren
 Besser und schneller ist ein neues Image ab November 2018 zu installieren!
-* Ein Python-Update ist nicht zu empfehlen. Es dauert je nach Version und anzahl der RPi-Kerne zu viel zu lange! Bei mir dauerte es einmal 5 Stunden!
+* Ein Python-Update ist nicht zu empfehlen. Es dauert je nach Version und Anzahl der RPi-Kerne zu viel zu lange! Bei mir dauerte es einmal 5 Stunden!
 
