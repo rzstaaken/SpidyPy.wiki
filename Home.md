@@ -1,28 +1,38 @@
 #   Welcome to the SpidyPy wiki!
 
-## Projekt: Spidy
-### Funktion:
+## Projekt: SpidyPy
+### Projektbeschreibung:
 * Raspberry Pi, egal welcher, oder ein ESP32 steuert die Abläufe (Bewegung) des Spidies.
-* Das Programm ist in Python geschrieben. Später sollte es auch auf dem ESP32 mit Micro-Python laufen.
+* Das Programm ist in Python geschrieben. Später sollte es auch direkt auf dem ESP32 mit Micro-Python laufen.
 * Die 3D Druckvorlagen sind von Thingiverse.com. Zu finden https://www.thingiverse.com/thing:1009659
 * Die Hardware und die Software wird selber **hier** entwickelt!
-* Als Servo-Controller dient der **PCA9685**. Dies macht die Verdrahtung einfach. Zur Zeit gibt es keine Lötarbeiten!
+* Als Servo-Controller dient der **PCA9685**. Dieses macht die Verdrahtung einfacher. Zur Zeit gibt es keine Lötarbeiten!
 
 ### Software:
 Die Python Startdatei ist **SpidyPy.py**
-Die .gitignor ist auf Visual Studio, Visual Studio Code, PyCharm und andere angepasst.
+Im selben Verzeichnis müssen sich auch diese folgenden Dateien befinden:
+* **Drag_and_Drop_Listbox.py** Hilfsklasse für das Verschieben in einer Listbox
+* **JsonIO.py** Hilfsklasse für die JSON-Dateien
+* **LegsMinMax.json** JSON-Datei, hier werden die Minimal- und Maximal-Werte für die Slider gelesen
+* **PCA9685.py** Treiber für den gleichnamigen Servocontroller
+* **SpiderDefaults.py** legt LegsMinMax.json wenn nicht vorhanden an, oder liest diese Datei
+* **SpidyPy.py** Hauptdatei, hiermit wird das Prg. gestartet
+* **TrialPCA01.py** Hier wird entschieden ob das Prg. mit Hardware läuft
+* * **/posi** Unterordner für Bewegungen 
+* * /posi/**SpidyHoch0.json** bewegt den Roboter nach oben
+* * /posi/**SpidyRunter0.json** bewegt den Roboter nach unten
+
+Weitere Dateien:
+* **.gitignor** ist auf Visual Studio, Visual Studio Code, PyCharm und andere angepasst.
+* **SpidyPy.pyproj** Projektdatei für Visual Studio
 ### Entwicklungsstand: Beta-Phase
 Die Entwicklung ist noch in der Beta-Phase!
 Das Programm läuft ersteinmal, aber der Spidy leider noch nicht.
 Er kann sich zwar bewegen, aber es fehlt ihm noch die Kraft um selber aufzustehen.
 
 ### Raspberry Pi oder LINUX ich denke auch MAC OS
-
-* (Auf dem RPi noch nicht getestet!)
-
-* (Achtung, es könnte sein, dass die Namen sich ändern oder dass neue dazukommen!)
-
-* (Mit Hardware funktioniert es nur auf einem Raspberry mit dem Benutzer 'pi'!)
+* Achtung, es könnte sein, dass sich die Namen der Dateien ändern oder dass neue dazukommen!
+* Mit Hardware funktioniert es nur auf einem Raspberry mit dem Benutzer 'pi'!
 
 Den Arbeitsordner erzeugen mit:
 ```
@@ -67,12 +77,10 @@ Programm starten:
 python3 SpidyPy.py
 ```
 
-### Auf dem neuen Raspbian Image ist schon Python V3.5.3 drauf. Nur wenn das Python kleiner V3.5 ist, sollte das neue Python installiert werden!
-### (Nur installieren wenn kleiner V3.5 ) Um Python V3.66 auf dem Raspberry Pi zu installieren
+### Python-Version soll >= V3.5
+Auf dem neuen Raspbian Image November 2018 ist schon Python V3.5.3 drauf. Nur wenn das Python kleiner V3.5 ist, sollte das neue Python installiert werden!
 
-```
-https://tecadmin.net/install-python-3-6-ubuntu-linuxmint/
-```
-
-Gesamte Anleitung befolgen. Die Installation dauert ca. 0,5 Stunden.
+### **Raspberry Pi** Nur installieren wenn Python kleiner V3.5 ) Um Python V3.66 auf dem Raspberry Pi zu installieren
+Besser und schneller ist ein neues Image ab November 2018 zu installieren!
+* Ein Python-Update ist nicht zu empfehlen. Es dauert je nach Version und anzahl der RPi-Kerne zu viel zu lange! Bei mir dauerte es einmal 5 Stunden!
 
