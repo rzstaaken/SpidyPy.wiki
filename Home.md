@@ -84,3 +84,6 @@ Auf dem neuen Raspbian Image November 2018 ist schon Python V3.5.3 drauf. Nur we
 Besser und schneller ist ein neues Image ab November 2018 zu installieren!
 * Ein Python-Update ist nicht zu empfehlen. Es dauert je nach Version und Anzahl der RPi-Kerne zu viel zu lange! Bei mir dauerte es einmal 5 Stunden!
 
+### Verdrahtung
+
+![spidyfritzing](https://user-images.githubusercontent.com/45656660/50423228-feff5e80-0852-11e9-9438-3ec955f7c028.PNG)
