@@ -87,3 +87,9 @@ Besser und schneller ist ein neues Image ab November 2018 zu installieren!
 ### Verdrahtung
 
 ![spidyfritzing](https://user-images.githubusercontent.com/45656660/50423228-feff5e80-0852-11e9-9438-3ec955f7c028.PNG)
+
+Die Fritzing-Library für den PCA9685 gibt es bei GitHub
+
+https://github.com/adafruit/Fritzing-Library/blob/master/parts/retired/PCA9685%2016x12-bit%20PWM%20Breakout.fzpz
+
+einfach download drücken!
