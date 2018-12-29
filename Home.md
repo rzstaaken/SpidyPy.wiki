@@ -36,7 +36,7 @@ Er kann sich zwar bewegen, aber es fehlt ihm noch die Kraft um selber aufzustehe
 
 Den Arbeitsordner erzeugen mit:
 ```
-rkdir SpidyPy
+mkdir SpidyPy
 ```
 
 Mit 'cd' in den Arbeitsordner wechseln.
