@@ -65,8 +65,8 @@ cd posi
 ```
 Die beiden Positionen von GitHub holen:
 ```
-wget https://github.com/rzstaaken/SpidyPy/blob/master/SpidyPy/posi/SpidyHoch0.json
-wget https://github.com/rzstaaken/SpidyPy/blob/master/SpidyPy/posi/SpidyRunter0.json
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/posi/SpidyHoch0.json
+wget https://raw.githubusercontent.com/rzstaaken/SpidyPy/master/SpidyPy/posi/SpidyRunter0.json
 ```
 Wieder zurück mit:
 ```
